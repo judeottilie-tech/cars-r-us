@@ -36,13 +36,11 @@ export const placeOrder = async () => {
 
     const response = await fetch("http://localhost:8088/orders", postOptions)
 
-    // Reset transient state after order is placed
     transientState.paintId = 0
     transientState.interiorId = 0
     transientState.technologyId = 0
     transientState.wheelId = 0
 
-    // Broadcast that state has changed
     const stateChanged = new CustomEvent("stateChanged")
     document.dispatchEvent(stateChanged)
 
