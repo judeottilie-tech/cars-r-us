@@ -45,10 +45,10 @@ const render = async () => {
         </article>
 
         <article class="customOrders">
-            <h2>Custom Car Orders</h2>
-            ${ordersHTML}
+        <h2>Custom Car Orders</h2>
+        ${await Orders()}
         </article>
-    `
+    `;
 
     container.innerHTML = composedHTML
 }

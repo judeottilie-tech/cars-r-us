@@ -7,7 +7,7 @@ const handlePaintChoice = (event) => {
 }
 
 export const Paint = async () => {
-    const response = await fetch("http://localhost:8088/paints")
+    const response = await fetch("https://localhost:7011/paintcolors");
     const paints = await response.json()
 
     let paintOptionsHTML = `<select id="paint">

@@ -7,7 +7,7 @@ const handleInteriorChoice = (event) => {
 }
 
 export const Interior = async () => {
-    const response = await fetch("http://localhost:8088/interiors")
+    const response = await fetch("https://localhost:7011/interiors");
     const interiors = await response.json()
 
     let interiorOptionsHTML = `<select id="interior">

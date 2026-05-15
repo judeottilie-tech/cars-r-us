@@ -7,7 +7,7 @@ const handleTechnologyChoice = (event) => {
 }
 
 export const Technology = async () => {
-    const response = await fetch("http://localhost:8088/technologies")
+    const response = await fetch("https://localhost:7011/technologies");
     const technologies = await response.json()
 
     let technologyOptionsHTML = `<select id="technology">

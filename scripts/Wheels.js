@@ -7,7 +7,7 @@ const handleWheelChoice = (event) => {
 }
 
 export const Wheels = async () => {
-    const response = await fetch("http://localhost:8088/wheels")
+    const response = await fetch("https://localhost:7011/wheels");
     const wheels = await response.json()
 
     let wheelOptionsHTML = `<select id="wheel">
